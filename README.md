@@ -13,6 +13,10 @@ A graphical solo miner for Gapcoin on NVIDIA cards. Gapcoin blocks are large gap
 - The cascade, on by default at shift 512 with the file `crt-22m-s512-73p-768-f25.txt`: every row is scored after the sieve and only the most promising 20 % are tested, which keeps about 45 % of the gaps. About 450,000 to 590,000 rows per second on the same card.
 - Live speed, current difficulty, gaps found and blocks, on one screen.
 
+## Download
+
+The ready-to-run miner (interface, engines, CRT files) is the archive `GapMiner-Horizon-2026-12-30-windows-x64.zip` on the [Releases](../../releases) page. Unzip it anywhere. This repository holds the sources, the launcher and the CRT files; the binaries are only in the archive.
+
 ## Start
 
 1. Open your Gapcoin wallet and let it synchronize. `gapcoin.conf` needs `server=1`, `rpcuser` and `rpcpassword`.
