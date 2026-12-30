@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "name": "ui-main.cpp",
+      "target": "main.cpp",
+      "base": "ADF64E42E4FBB967DBBFC16F2A7338F2C692F42152C8382DB30EA215BE9DD864",
+      "sha": "8C4B63BD477CABD57309CB0C023A48469BCBABECED03434BCFCE7E0C346B65F0"
+    },
+    {
+      "name": "riecoin_cuda_workspace.cpp",
+      "target": "riecoin_cuda_workspace.cpp",
+      "base": "E4EA6F83D73F9F6A6E3335CA0DC173C50527ACBF519A59D4EA95884C44EF8EA2",
+      "sha": "E4EA6F83D73F9F6A6E3335CA0DC173C50527ACBF519A59D4EA95884C44EF8EA2"
+    },
+    {
+      "name": "primecoin_workspace.h",
+      "target": "coins/primecoin/primecoin_workspace.h",
+      "base": "1CE80FC74020A071B4FB588DD0C8F92C4390BCFF630EADA1B5AEE6561EAF61CC",
+      "sha": "1CE80FC74020A071B4FB588DD0C8F92C4390BCFF630EADA1B5AEE6561EAF61CC"
+    },
+    {
+      "name": "horizon_mining_clock.h",
+      "target": "horizon_mining_clock.h",
+      "base": "D7FD563C94EADB9FAC5C09C6FB559633134997FD24402805E07518CBC4084930",
+      "sha": "D7FD563C94EADB9FAC5C09C6FB559633134997FD24402805E07518CBC4084930"
+    },
+    {
+      "name": "horizon_measured_yield_panel.h",
+      "target": "horizon_measured_yield_panel.h",
+      "base": "B65C4758E171AC8C7FBCD0A4C0BA852E0C7D94B0C29DF15A2F17EF0401B8EBF5",
+      "sha": "B65C4758E171AC8C7FBCD0A4C0BA852E0C7D94B0C29DF15A2F17EF0401B8EBF5"
+    },
+    {
+      "name": "riecoin_card_layout.h",
+      "target": "riecoin_card_layout.h",
+      "base": "44DB4A292A358E27860AFF4101111E4C988CECAF05C6A10B836A153A2784627C",
+      "sha": "44DB4A292A358E27860AFF4101111E4C988CECAF05C6A10B836A153A2784627C"
+    },
+    {
+      "name": "horizon_validated_survival.h",
+      "target": "horizon_validated_survival.h",
+      "base": "5583E8C2EB7B6AEED478DE71A2B4617936A400CD382F87F16DBD7C78CBC2FD5F",
+      "sha": "5583E8C2EB7B6AEED478DE71A2B4617936A400CD382F87F16DBD7C78CBC2FD5F"
+    },
+    {
+      "name": "horizon_coin_status.h",
+      "target": "horizon_coin_status.h",
+      "base": "EC4FD9FF189B140E762868E871C4E1303681AA46B5D957A5BC0449E393A7EF65",
+      "sha": "EC4FD9FF189B140E762868E871C4E1303681AA46B5D957A5BC0449E393A7EF65"
+    }
+  ],
+  "scope": "X105 restores same Gapcoin theatre at all sizes; only gap display geometry changes. All other source bytes inherited X044F."
+}

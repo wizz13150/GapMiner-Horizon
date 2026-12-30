@@ -1,0 +1,29 @@
+# Build outputs
+*.d
+*.o
+*.obj
+*.pdb
+*.a
+*.lib
+*.dll
+*.exe
+
+/bin/
+/build/
+/dist/
+
+# Runtime and benchmark evidence belongs in explicit, reproducible result bundles.
+/evidence/
+*.csv
+*.log
+
+# Machine-local credentials and test state never enter source control.
+/.local/
+/.deps/
+
+# Local editor and OS files
+.vs/
+.vscode/
+*.user
+Thumbs.db
+Desktop.ini

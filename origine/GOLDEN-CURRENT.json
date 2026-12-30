@@ -1,0 +1,123 @@
+{
+    "qa":  {
+               "native":  {
+                              "workers_unchanged":  true,
+                              "status":  "CAPTURED_NATIVE_WINDOWS",
+                              "ui_sha":  "E1A6B262D7CB391FBD1B94F714535A556429A028B01287E72E3DA2C23F4F38CC",
+                              "rows":  [
+                                           {
+                                               "name":  "compact",
+                                               "phase_before":  0.3513426334398982,
+                                               "phase_after":  0.8814343573988079,
+                                               "png_sha":  "65FF026310829CC610F3F89A7DC94B05CAD050565B7E1CE6FC726C214FDF1FE4"
+                                           },
+                                           {
+                                               "name":  "opening",
+                                               "phase_before":  0.8022790102961707,
+                                               "phase_after":  0.40169710376379797,
+                                               "png_sha":  "AD5B556FACCBB353CBD8A4C3E41102F554E07255FB6F84532A8F533A699A8686"
+                                           },
+                                           {
+                                               "name":  "fullscreen",
+                                               "phase_before":  0.26729769252878965,
+                                               "phase_after":  0.8819929380408649,
+                                               "png_sha":  "CB60AC66369D2A9D68E7A90729647B8B71CDC27BF600C2BBF6026F6701514FFB"
+                                           },
+                                           {
+                                               "name":  "opening-motion",
+                                               "phase_before":  0.5754661106247875,
+                                               "phase_after":  0.19232173810059544,
+                                               "png_sha":  "3C07C79091EB38B68CA24E8B1E6363A19E0A7B7C96091B0C823941215D90EB43"
+                                           }
+                                       ],
+                              "worker":  {
+                                             "path":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\miner\\gapminer.exe",
+                                             "pid":  12472,
+                                             "born":  134338845093615702
+                                         }
+                          },
+               "ui_sha":  "E1A6B262D7CB391FBD1B94F714535A556429A028B01287E72E3DA2C23F4F38CC",
+               "review":  {
+                              "ui_sha":  "E1A6B262D7CB391FBD1B94F714535A556429A028B01287E72E3DA2C23F4F38CC",
+                              "visual_pass":  true,
+                              "reviewer":  "root",
+                              "scope":  "Gapcoin p/q instruments, producer/verifier rails, matrix and HUD restored at1080x680,1280x768,fullscreen. Three native images inspected. Four same-process phase pairs advance. Cards/other coin sources unchanged. This is visual/attachment QA, not miner/proof/CPD qualification.",
+                              "caveats":  "Minimum window graph remains shallow. Read-only attach began in an existing journal mid-run; compact capture reports one broken verification chain. Must check owned production startup separately; do not reinterpret this as a passed verifier test.",
+                              "worker_unchanged":  {
+                                                       "pid":  12472,
+                                                       "born":  134338845093615702
+                                                   }
+                          }
+           },
+    "ui":  "X105",
+    "rollback":  {
+                     "task_xml":  "C:\\Gapcoin\\stage\\ASTRA-CROSSCOIN-X105-GAP-ANIMATIONS-20260914-v1\\promotion-before",
+                     "ui":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\GapMiner-CurrentUI-Golden-Crosscoin-X044F-v39.exe",
+                     "owner":  "C:\\Gapcoin\\stage\\ASTRA-CROSSCOIN-X044F-GAP-FIT-20260913-v1\\hold-golden-w8.ps1"
+                 },
+    "variant":  "W8/S6/X010",
+    "utc":  "2026-09-14T19:14:16.0988868Z",
+    "root":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1",
+    "files":  [
+                  {
+                      "relative_path":  "GapMiner-CurrentUI-Golden-Crosscoin-X105-v40.exe",
+                      "bytes":  10953758,
+                      "sha256":  "E1A6B262D7CB391FBD1B94F714535A556429A028B01287E72E3DA2C23F4F38CC"
+                  },
+                  {
+                      "relative_path":  "launch-current-gapcoin-golden.ps1",
+                      "bytes":  8394,
+                      "sha256":  "2F3A3AD5402B622AC4ECF51664CC676A8E2A2843C138831B7F4BBFD016D3BF97"
+                  },
+                  {
+                      "relative_path":  "golden-gapcoin-environment-X105.ps1",
+                      "bytes":  2998,
+                      "sha256":  "C58DE4C8CA31E9BC2CEF3AC091BBF5BAD61C4507BEB931261026ED5C8EDA0EEE"
+                  },
+                  {
+                      "relative_path":  "miner\\gapminer.exe",
+                      "bytes":  1212416,
+                      "sha256":  "816F1B8C43135B788E6EA26CDB91DFDB33F895B655CB577EE600B90481101733"
+                  },
+                  {
+                      "relative_path":  "miner\\gapminer-cuda.dll",
+                      "bytes":  4880896,
+                      "sha256":  "8D8230EA8FF5EE26E574F76282525C7D06892D8CB6B88D09A15D5E6F6F55B000"
+                  },
+                  {
+                      "relative_path":  "profiles\\crt-22m-s512-73p-768-f25.txt",
+                      "bytes":  237,
+                      "sha256":  "EDB8BEB6CC6B347B6A62820858482915623A5CCE6D55A2BB7024C38AEBA0574E"
+                  }
+              ],
+    "worker":  {
+                   "path":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\miner\\gapminer.exe",
+                   "pid":  4660,
+                   "born":  134338868453859677
+               },
+    "coin":  "Gapcoin",
+    "schema":  "gapcoin-golden-current-v1",
+    "external_dependencies":  {
+                                  "wallet_configuration":  "Existing user configuration unchanged; never copied to evidence",
+                                  "toolchain":  "C:\\Gapcoin\\toolchain\\msys64\\ucrt64"
+                              },
+    "ui_process":  {
+                       "path":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\GapMiner-CurrentUI-Golden-Crosscoin-X105-v40.exe",
+                       "pid":  2616,
+                       "born":  134338868434284280
+                   },
+    "riecoin":  {
+                    "version":  "R346",
+                    "device":  "RTX3090",
+                    "helper":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\riecoin-device-control.ps1",
+                    "helper_sha256":  "5179E9FAA8081501ADB5ADCFCD7026915851B94D0B4F552603D2D88F52F68258",
+                    "stage":  "C:\\Gapcoin\\stage\\ASTRA-RIECOIN-SIDECAR-A11-20260906-v1\\astra-riecoin-r346-production.exe",
+                    "stage_sha256":  "E743D36C5591F1F09C659CF16504C15A20DFA7185380009855955F789DBB4A84",
+                    "atlas_owner":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\miner\\riecoin-r346\\r346-owner.exe",
+                    "atlas_owner_sha256":  "E5ED6A650A12FA36126702DEE87B353FEC3E662CDB85820245B9A72C6FF5A91C",
+                    "promotion":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\promotions\\R346-20260920\\promotion.json",
+                    "rollback":  "C:\\Gapcoin\\stage\\Horizon-ANCHOR2-E2E-20260824-v1\\promotions\\R346-20260920\\riecoin-device-control-R322.ps1",
+                    "state":  "DEFAULT_PROFILE_PROMOTED_NOT_RUNNING",
+                    "utc":  "2026-09-20T18:06:33.3282124Z"
+                }
+}

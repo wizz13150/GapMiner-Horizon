@@ -1,0 +1,61 @@
+{
+  "schema": "gapminer-gpu-controller-config-v1",
+  "state_dir": "runtime/gpu-control",
+  "telemetry_path": "telemetry.jsonl",
+  "poll_interval_seconds": 1.0,
+  "temperature": {
+    "lower_c": 82.0,
+    "upper_c": 84.0,
+    "condition_release_c": 83.0
+  },
+  "live_mutations": false,
+  "restore_on_exit": true,
+  "owner_required": true,
+  "devices": [
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000306",
+      "enabled": true,
+      "normal_power_limit_w": 170,
+      "thermal_power_limit_w": 150,
+      "normal_fan_percent": null,
+      "thermal_fan_percent": null,
+      "normal_work_percent": 100,
+      "thermal_work_percent": 60,
+      "work_pacing_enabled": false,
+      "clock": {
+        "enabled": false,
+        "min_mhz": 1200,
+        "conditioning_max_mhz": 1350,
+        "target_max_mhz": 1800,
+        "step_mhz": 25
+      },
+      "allowed_process_names": [
+        "GapMiner-Horizon.exe",
+        "GapMiner-Horizon-shift256-autostart-retry.exe",
+        "gapminer.exe"
+      ]
+    },
+    {
+      "uuid": "GPU-00000000-0000-0000-0000-000000000309",
+      "enabled": false,
+      "normal_power_limit_w": null,
+      "thermal_power_limit_w": null,
+      "normal_fan_percent": null,
+      "thermal_fan_percent": null,
+      "normal_work_percent": 100,
+      "thermal_work_percent": 50,
+      "work_pacing_enabled": false,
+      "clock": {
+        "enabled": false,
+        "min_mhz": null,
+        "conditioning_max_mhz": null,
+        "target_max_mhz": null,
+        "step_mhz": 25
+      },
+      "allowed_process_names": [
+        "GapMiner-Horizon.exe",
+        "gapminer.exe"
+      ]
+    }
+  ]
+}

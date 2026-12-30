@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gapcoin.example/schemas/gapminer-gpu-controller-ui-v1.schema.json",
+  "title": "GapMiner narrow GPU controller UI handoff",
+  "oneOf": [
+    {
+      "title": "Request",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "request_id", "uuid", "enabled", "requested_utc", "status", "requires_controller_handler"],
+      "properties": {
+        "schema": { "const": "gapminer-gpu-controller-ui-request-v1" },
+        "request_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{1,128}$" },
+        "uuid": { "type": "string", "pattern": "^GPU-[0-9A-Fa-f-]{4,}$" },
+        "enabled": { "type": "boolean" },
+        "lower_c": { "type": ["number", "null"] },
+        "upper_c": { "type": ["number", "null"] },
+        "condition_release_c": { "type": ["number", "null"] },
+        "thermal_work_percent": { "type": ["integer", "null"], "minimum": 0, "maximum": 100 },
+        "clock": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "min_mhz": { "type": ["integer", "null"], "minimum": 100, "maximum": 10000 },
+            "conditioning_max_mhz": { "type": ["integer", "null"], "minimum": 100, "maximum": 10000 },
+            "target_max_mhz": { "type": ["integer", "null"], "minimum": 100, "maximum": 10000 },
+            "step_mhz": { "type": "integer", "minimum": 1, "maximum": 1000, "default": 25 }
+          }
+        },
+        "requested_utc": { "type": "string", "minLength": 1 },
+        "status": { "const": "pending" },
+        "requires_controller_handler": { "const": true }
+      }
+    },
+    {
+      "title": "Response",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema", "request_id", "uuid", "status", "detail", "observed_utc", "controller_generation"],
+      "properties": {
+        "schema": { "const": "gapminer-gpu-controller-ui-response-v1" },
+        "request_id": { "type": "string", "pattern": "^[A-Za-z0-9_-]{1,128}$" },
+        "uuid": { "type": "string", "pattern": "^GPU-[0-9A-Fa-f-]{4,}$" },
+        "status": { "enum": ["applied", "rejected"] },
+        "detail": { "type": "string" },
+        "observed_utc": { "type": ["string", "null"] },
+        "controller_generation": { "type": ["string", "null"] }
+      }
+    }
+  ]
+}

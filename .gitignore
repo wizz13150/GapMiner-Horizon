@@ -1,0 +1,14 @@
+# Binaries are shipped in the release archive, not in git.
+app/*.exe
+app/*.dll
+app/generic/
+app/imageformats/
+app/networkinformation/
+app/platforms/
+app/styles/
+app/tls/
+app/miner/
+app/miner-all-shifts/
+app/miner-cascade/
+app/runs/
+journaux/

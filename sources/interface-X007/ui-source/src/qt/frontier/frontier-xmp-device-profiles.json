@@ -1,0 +1,23 @@
+{
+  "schema": "gapcoin-frontier-compute-profiles-v1",
+  "profiles": [
+    {
+      "device_id": "GPU-9b4a9af7-c0e9-a061-212b-9d31188a24ac",
+      "compute_profile": "XMP-AB-D512",
+      "compute_shift": 512,
+      "e2e_positions_s": 969060.0,
+      "powm_s": 1286981.0,
+      "efficiency_positions_per_joule": null,
+      "scope": "DEDICATED_8192_X_20_IMPORT_COMPUTE_EXPORT_AB"
+    },
+    {
+      "device_id": "GPU-33f44d5c-91e4-6ab6-1e45-8c93135fd265",
+      "compute_profile": "XMP-D2D-SMOKE",
+      "compute_shift": 512,
+      "e2e_positions_s": 775170.0,
+      "powm_s": 919540.0,
+      "efficiency_positions_per_joule": null,
+      "scope": "CONCURRENT_DEVICE_PIPELINE_SMOKE_NOT_EXCLUSIVE_BENCHMARK"
+    }
+  ]
+}

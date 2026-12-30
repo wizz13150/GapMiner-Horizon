@@ -1,0 +1,185 @@
+{
+  "schema": "gapminer-target-aware-full-crt-portfolio-gate-v1",
+  "observed_local_date": "2026-08-25",
+  "request_ids": [
+    "R-20260825-035",
+    "R-20260823-029",
+    "R-20260823-023",
+    "R-20260823-025"
+  ],
+  "status": "PASS_EXACT_FINITE_GATE_NO_POSITIVE_SELECTION_BOUND",
+  "claim_layer": "standalone_default_off_cpu_gmp_finite_component",
+  "promotion": false,
+  "e2e_claim": false,
+  "authority_preflight": {
+    "execution_head_bytes": 9469,
+    "execution_head_sha256": "084EA89A424EA6285F98B90DECA98F3472328A11CA7E13322FB44CA7ADAADF23",
+    "execution_head_digest_match": true,
+    "plan_v2_bytes": 52569,
+    "plan_v2_sha256": "AB6107295FD1C4567A06CEFF51A3C1E1BC7AE1132B377DDF736F324A54114E69",
+    "selected_cursor": "D23-TARGET-AWARE-FULL-CRT-PORTFOLIO-GATE"
+  },
+  "duplicate_preflight": {
+    "true_duplicate_found": false,
+    "nearest_existing_gates": [
+      "D23L residue scale lattice",
+      "D23M lane-local bitmap",
+      "D23N bounded queues",
+      "D18E lane-local PRP replay",
+      "D23N minimum-merit bracket contract"
+    ],
+    "missing_boundary_now_closed": "complete content-addressed S512 CRT supports compared on identical fresh deterministic work hashes at both M22 and M30, including probable-consecutive gap and full-wall accounting"
+  },
+  "inputs": {
+    "shift": 512,
+    "works": 4,
+    "prp_repetitions": 25,
+    "work_hash_derivation": "SHA256(gapminer-target-aware-full-crt-portfolio-v1/work/<index>) with the high bit forced to preserve the production 256-bit work-domain invariant",
+    "work_hashes_hex": [
+      "a3def84b45eb8a420391bbc4b6468ce92743b893da4b2158c5cf9872678e3509",
+      "d1bc073449a137cef7292910fa090020b1cbee4af3c8db323e68048fd99387ed",
+      "cacf62b331385de5d4a089853b06643ec0a3732047bf6ba42ce5c7543204543b",
+      "9b37bf6114b5a17e566c92f8e3d5bc25ef20d7695892ce9c8259523ecd500cbb"
+    ],
+    "targets_q48": {
+      "M22": 6192449487634432,
+      "M30": 8444249301319680
+    },
+    "geometries": [
+      {
+        "label": "CRT22",
+        "path": "crt/crt-22m-512s-761-verified.txt",
+        "bytes": 240,
+        "content_sha256": "6D04340BAD9D805770A2E87511062B45283E8BA97C1EEFE04134D5C84288A565",
+        "offset_sha256": "25bdb2aae095b50ae4d2b0c5463df626bc7957a914f576036760eb98078bafca",
+        "n_primes": 74,
+        "size": 11319,
+        "complete_support_per_work": 761,
+        "support_sha256": "744c83d4cc311b652f4dd6ea846dbada21a083f8ce4e6794e06d58fc95944431"
+      },
+      {
+        "label": "CRT30",
+        "path": "crt/crt-30m-512s-anchor-first-1230-20260824.txt",
+        "bytes": 241,
+        "content_sha256": "7C20D5C9B8B24AF914C0543C463526A032954F54B357687C47837842C7C22E6A",
+        "offset_sha256": "73c5acbc2a8699983531a2816a23822a6e89e6837036d6f3c0f243173b1edc72",
+        "n_primes": 74,
+        "size": 16386,
+        "complete_support_per_work": 1230,
+        "support_sha256": "d95e17655ccb8541bd396dc02eed88b8b7a9f07c1d857e038dc1d6d4ff1715ce"
+      }
+    ]
+  },
+  "coverage_contract": {
+    "definition": "SHA256(schema, CRT content SHA-256, shift, ordered work hashes, production row bases, complete support-offset digest)",
+    "comparison_identity": "d61dd1a0c9e730251802df25645b5a9a3c2a818b19ef543cc3e54a72faeaafb9",
+    "crt22_coverage_identity": "4d73166622a75590a8f716514e132f4bf2718088a6d41c96f6208f319d9ab0dc",
+    "crt30_coverage_identity": "3483eb9c42f797c6b9b9b201fd0c2f25dab544ca61b1dc5bf39a41f0609a9cd3",
+    "same_support": false,
+    "intersection_candidates": 0,
+    "crt22_candidates": 3044,
+    "crt30_candidates": 4920,
+    "lossless_claim": false
+  },
+  "exactness": {
+    "production_parser_identity_roundtrip": "PASS",
+    "independent_strict_parser_roundtrip": "PASS",
+    "complete_congruence_support_validation": "PASS",
+    "gmp_nextprime_vs_explicit_probable_prime_scan": "PASS_ZERO_MISMATCH",
+    "canonical_powutils_merit_vs_independent_gmp_q48_oracle": "PASS_ZERO_MISMATCH",
+    "deterministic_ab_ba_replay": "PASS",
+    "malformed_whole_gate_fallback": "PASS_EXIT_3_SELECTION_PUBLISHED_0",
+    "gap_semantics": "gap lengths are exact integer differences between GMP probable-consecutive endpoints; definite endpoint gaps require mpz_probab_prime_p==2 for both endpoints",
+    "definite_endpoint_gaps": 0
+  },
+  "results": {
+    "CRT22": {
+      "support_candidates": 3044,
+      "support_prp_calls": 3044,
+      "support_probable_primes": 60,
+      "support_definite_primes": 0,
+      "gmp_oracle_nextprime_calls": 60,
+      "endpoint_scan_prp_calls": 23414,
+      "total_explicit_physical_prp_calls": 26458,
+      "probable_consecutive_gaps": 60,
+      "exact_gap_lengths_over_probable_chain": 60,
+      "M22_qualified_opportunities": 0,
+      "M30_qualified_opportunities": 0,
+      "maximum_merit_q48": 1825915162856660,
+      "maximum_merit": 6.486953775410,
+      "gap_sha256": "ee7fc8aa1c13effdfa0f22acab571fe11ae212333af5d39ad7894e049c5ba513",
+      "primary_full_evaluation_wall_seconds": 2.719205000,
+      "replay_wall_seconds": 7.131040500
+    },
+    "CRT30": {
+      "support_candidates": 4920,
+      "support_prp_calls": 4920,
+      "support_probable_primes": 87,
+      "support_definite_primes": 0,
+      "gmp_oracle_nextprime_calls": 87,
+      "endpoint_scan_prp_calls": 32031,
+      "total_explicit_physical_prp_calls": 36951,
+      "probable_consecutive_gaps": 87,
+      "exact_gap_lengths_over_probable_chain": 87,
+      "M22_qualified_opportunities": 0,
+      "M30_qualified_opportunities": 0,
+      "maximum_merit_q48": 1817447150507180,
+      "maximum_merit": 6.456869352104,
+      "gap_sha256": "8eb5fefde295a46da23490be7994c34fd92ac9a91982184128049e497b654c4a",
+      "primary_full_evaluation_wall_seconds": 9.762455200,
+      "replay_wall_seconds": 10.400605300
+    },
+    "full_gate_wall_seconds": 30.067282400,
+    "M22_exact_opportunities_per_explicit_prp_cross_delta": 0,
+    "M30_exact_opportunities_per_explicit_prp_cross_delta": 0,
+    "positive_exact_finite_rate_bound": false
+  },
+  "first_compensating_cost": {
+    "observation": "The complete fresh finite supports produced zero M22 and zero M30 opportunities for both geometries, so no target-aware selection bound exists. Explicit endpoint scanning dominated the measurable work before any target opportunity appeared.",
+    "crt22_endpoint_scan_share_percent": 88.494973,
+    "crt30_endpoint_scan_share_percent": 86.685069,
+    "crt30_over_crt22_support_ratio": 1.616294350,
+    "crt30_over_crt22_total_explicit_prp_ratio": 1.396590823,
+    "consequence": "A wider same-family finite sample would mostly buy more GMP endpoint scans without a demonstrated positive target-qualified signal; the next discriminating experiment must change sampling representation or derive a pre-PRP exact opportunity bound, not tune one residue."
+  },
+  "production_insertion": null,
+  "production_insertion_reason": "Forbidden: neither M22 nor M30 has a positive exact finite rate bound, and the supports differ.",
+  "test": {
+    "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/test-target-aware-full-crt-portfolio-gate.ps1 -Works 4",
+    "compiler": "g++.exe (Rev6, Built by MSYS2 project) 16.1.0",
+    "flags": "-std=c++17 -O2 -Wall -Wextra -Wpedantic -Werror -Wno-deprecated-declarations",
+    "exit_code": 0,
+    "malformed_subtest_exit_code": 3,
+    "ephemeral_binary": {
+      "bytes": 272337,
+      "sha256": "070126D5C1EED2A1D9A980CB044D5B867056A5CF8CE9EAA8B97F0BD1A8DA78F1"
+    }
+  },
+  "artifacts": {
+    "source": {
+      "path": "tools/target-aware-full-crt-portfolio-gate.cpp",
+      "bytes": 33208,
+      "sha256": "E173FF0F7CF36E1D352CE3C6411DFC9CE7A812455193111CE5FDF7E65F55C620"
+    },
+    "test_runner": {
+      "path": "tools/test-target-aware-full-crt-portfolio-gate.ps1",
+      "bytes": 2711,
+      "sha256": "6946B07FC6DF6558D334CA5FEC2C661B7E44C8D1A5E38E6DB81877C108809131"
+    },
+    "read_only_production_identity_dependency": {
+      "path": "src/CrtGeometryIdentity.cpp",
+      "sha256": "89DEC5BA68598DFF1BC0FC6BCF94133F9857E19B881DAB6D7F4EB50E16D776E5"
+    },
+    "read_only_production_merit_dependency": {
+      "path": "src/PoWCore/src/PoWUtils.cpp",
+      "sha256": "E71D09AC5BCE4EA60FE438FC1627E38C95418B58F899117EDCE35E1A4B160307"
+    }
+  },
+  "nonclaims": [
+    "No Horizon, golden, runtime, remote, CUDA, miner, network, energy, journal, submission, or production file was touched.",
+    "No local-to-E2E gain follows.",
+    "No geometry is called lossless because the complete supports and coverage identities differ.",
+    "No one-residue tuning, anchor, frontier, or persistent-edge mechanism was tested.",
+    "GMP probable-prime endpoints are not mislabeled as proven primes."
+  ]
+}

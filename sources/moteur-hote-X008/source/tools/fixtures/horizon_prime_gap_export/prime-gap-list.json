@@ -1,0 +1,18 @@
+{
+  "schema": "horizon-prime-gap-list-catalog-v1",
+  "source": "offline-test-fixture",
+  "entries": [
+    {
+      "start_prime": "113",
+      "end_prime": "127",
+      "gap": 14,
+      "merit_decimal": "11.75"
+    },
+    {
+      "start_prime": "107",
+      "end_prime": "109",
+      "gap": 2,
+      "merit_decimal": "0.009"
+    }
+  ]
+}

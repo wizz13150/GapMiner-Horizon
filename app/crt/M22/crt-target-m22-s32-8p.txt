@@ -1,0 +1,5 @@
+|== ChineseSet ==|
+n_primes:     8
+size:         4392
+n_candidates: 738
+offset:       9697494

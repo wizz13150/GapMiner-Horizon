@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/frontier">
+    <file alias="master-concept.png">../../../share/pixmaps/frontier/gapcoin-frontier-master-concept-v1.png</file>
+    <file alias="app-icon.png">../../../share/pixmaps/frontier/gapcoin-frontier-app-icon-v1.png</file>
+    <file alias="riecoin-logo.png">../../../share/pixmaps/frontier/riecoin-official-horizon.png</file>
+    <file alias="primecoin-logo.png">../../../share/pixmaps/frontier/primecoin-official-horizon.png</file>
+    <file alias="chevron-down.svg">chevron-down.svg</file>
+    <file alias="chevron-up.svg">chevron-up.svg</file>
+  </qresource>
+</RCC>
